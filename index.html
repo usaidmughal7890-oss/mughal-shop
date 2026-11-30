@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUGHAL | Premium Store</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <a href="#" class="logo">MUGHAL<span>.</span></a>
+
+        <div class="location">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+                <small>Deliver to</small>
+                <b>Pakistan</b>
+            </div>
+        </div>
+
+        <div class="search-box">
+            <select id="category">
+                <option value="all">All</option>
+                <option value="electronics">Electronics</option>
+                <option value="fashion">Fashion</option>
+                <option value="accessories">Accessories</option>
+            </select>
+
+            <input type="text" id="searchInput"
+            placeholder="Search MUGHAL Store...">
+
+            <button id="searchBtn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+        <div class="nav-links">
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+        </div>
+
+        <button class="cart-btn" id="cartButton">
+            <i class="fa-solid fa-cart-shopping"></i>
+            Cart <span id="cartCount">0</span>
+        </button>
+    </nav>
+
+    <!-- SECOND NAVBAR -->
+    <div class="panel">
+        <a href="#products"><i class="fa-solid fa-bars"></i> All</a>
+        <a href="#products">Today's Deals</a>
+        <a href="#products">Electronics</a>
+        <a href="#products">Fashion</a>
+        <a href="#about">Customer Service</a>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="tag">PREMIUM COLLECTION 2026</span>
+            <h1>SHOP THE <span>FUTURE</span></h1>
+            <p>Discover premium products with an extraordinary shopping experience.</p>
+            <a href="#products" class="hero-btn">EXPLORE NOW <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features">
+        <div><i class="fa-solid fa-truck-fast"></i><p>Fast Delivery</p></div>
+        <div><i class="fa-solid fa-shield-halved"></i><p>Secure Shopping</p></div>
+        <div><i class="fa-solid fa-star"></i><p>Premium Quality</p></div>
+        <div><i class="fa-solid fa-headset"></i><p>24/7 Support</p></div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="products-section" id="products">
+        <div class="section-heading">
+            <div>
+                <span class="tag">OUR COLLECTION</span>
+                <h2>Featured <span>Products</span></h2>
+            </div>
+            <p>Explore our latest premium collection.</p>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+
+            <div class="product-card" data-name="Headphone Ultra" data-category="electronics">
+                <div class="product-image">
+                    <img src="headphone.jpg" alt="Premium Headphones">
+                    <span class="sale">HOT</span>
+                </div>
+                <div class="product-info">
+                    <small>Electronics</small>
+                    <h3>Headphone Ultra</h3>
+                    <p class="price">Rs. 8,500</p>
+                    <button class="add-cart" data-name="Headphone Ultra" data-price="8500">
+                        <i class="fa-solid fa-cart-plus"></i> Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card" data-name="iPhone 18 Pro" data-category="electronics">
+                <div class="product-image">
+                    <img src="iphone.jpg" alt="iPhone">
+                    <span class="sale">NEW</span>
+                </div>
+                <div class="product-info">
+                    <small>Electronics</small>
+                    <h3>iPhone 18 Pro</h3>
+                    <p class="price">Rs. 350,000</p>
+                    <button class="add-cart" data-name="iPhone 18 Pro" data-price="350000">
+                        <i class="fa-solid fa-cart-plus"></i> Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card" data-name="Wireless Bluetooth" data-category="electronics">
+                <div class="product-image">
+                    <img src="bluetooth.jpg" alt="Bluetooth">
+                </div>
+                <div class="product-info">
+                    <small>Electronics</small>
+                    <h3>Wireless Bluetooth</h3>
+                    <p class="price">Rs. 4,500</p>
+                    <button class="add-cart" data-name="Wireless Bluetooth" data-price="4500">
+                        <i class="fa-solid fa-cart-plus"></i> Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card" data-name="MacBook" data-category="electronics">
+                <div class="product-image">
+                    <img src="macbook.jpg" alt="MacBook">
+                </div>
+                <div class="product-info">
+                    <small>Electronics</small>
+                    <h3>MacBook</h3>
+                    <p class="price">Rs. 250,000</p>
+                    <button class="add-cart" data-name="MacBook" data-price="250000">
+                        <i class="fa-solid fa-cart-plus"></i> Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card" data-name="Luxury Watch" data-category="accessories">
+                <div class="product-image">
+                    <img src="watch he.jpg" alt="Luxury Watch">
+                </div>
+                <div class="product-info">
+                    <small>Accessories</small>
+                    <h3>Luxury Watch</h3>
+                    <p class="price">Rs. 12,000</p>
+                    <button class="add-cart" data-name="Luxury Watch" data-price="12000">
+                        <i class="fa-solid fa-cart-plus"></i> Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card" data-name="Premium Shoes" data-category="fashion">
+                <div class="product-image">
+                    <img src="shoes.jpg" alt="Shoes">
+                </div>
+                <div class="product-info">
+                    <small>Fashion</small>
+                    <h3>Premium Shoes</h3>
+                    <p class="price">Rs. 7,000</p>
+                    <button class="add-cart" data-name="Premium Shoes" data-price="7000">
+                        <i class="fa-solid fa-cart-plus"></i> Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card" data-name="Fashion Collection" data-category="fashion">
+                <div class="product-image">
+                    <img src="fasion.jpg" alt="Fashion">
+                </div>
+                <div class="product-info">
+                    <small>Fashion</small>
+                    <h3>Fashion Collection</h3>
+                    <p class="price">Rs. 5,000</p>
+                    <button class="add-cart" data-name="Fashion Collection" data-price="5000">
+                        <i class="fa-solid fa-cart-plus"></i> Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card" data-name="Premium Bottle" data-category="accessories">
+                <div class="product-image">
+                    <img src="bottle.jpg" alt="Bottle">
+                </div>
+                <div class="product-info">
+                    <small>Accessories</small>
+                    <h3>Premium Bottle</h3>
+                    <p class="price">Rs. 2,000</p>
+                    <button class="add-cart" data-name="Premium Bottle" data-price="2000">
+                        <i class="fa-solid fa-cart-plus"></i> Add To Cart
+                    </button>
+                </div>
+            </div>
+
+        </div>
+        <p id="noResults">No products found.</p>
+    </section>
+
+    <!-- CART -->
+    <section class="cart-section" id="cart">
+        <h2>Your <span>Shopping Cart</span></h2>
+        <div id="cartItems">Your cart is empty.</div>
+        <h3>Total: <span id="cartTotal">Rs. 0</span></h3>
+        <button id="clearCart" class="clear-btn">Clear Cart</button>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <h2>Welcome To <span>MUGHAL STORE</span></h2>
+        <p>Your destination for premium shopping. Quality, style and convenience — all in one place.</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-main">
+            <div>
+                <h2 class="logo">MUGHAL<span>.</span></h2>
+                <p>Premium Shopping Experience.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <a href="#products">Products</a>
+                <a href="#about">About Us</a>
+                <a href="#cart">Shopping Cart</a>
+            </div>
+            <div>
+                <h3>Customer Support</h3>
+                <a href="#">Contact Us</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 MUGHAL STORE. All Rights Reserved.
+        </div>
+    </footer>
+
+    <button id="backToTop" title="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+     <script src="index.js"></script>
+
+</body>
+</html>
